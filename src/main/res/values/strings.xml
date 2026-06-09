@@ -1,3 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Livros</string>
+    <string name="app_name">Livros Geolocalizados</string>
+
+    <!-- Onde / em que situação o livro foi encontrado -->
+    <string-array name="situations">
+        <item>Biblioteca</item>
+        <item>Livraria</item>
+        <item>Aula</item>
+        <item>Indicação</item>
+        <item>Leitura em casa</item>
+        <item>Viagem</item>
+        <item>Outro</item>
+    </string-array>
+
+    <!-- Status de leitura -->
+    <string-array name="reading_status">
+        <item>Quero ler</item>
+        <item>Lendo</item>
+        <item>Concluído</item>
+    </string-array>
 </resources>
